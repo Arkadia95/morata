@@ -1,6 +1,6 @@
 # Morata
 
-Morata Regular 1.300 is an original display typeface by Arkadia. This package contains the editable UFO, built TTF and OTF, and a specimen.
+Morata Regular 1.300 is an original display typeface by Arteflex Studio. This package contains the editable UFO, built TTF and OTF, and a specimen.
 
 ## Build
 
