@@ -3,7 +3,7 @@ from glyphsLib.glyphdata import get_glyph
 from fontTools.ttLib import TTFont
 import uharfbuzz as hb
 core=[v for l in Path('GF_Latin_Core.txt').read_text().splitlines() if (v:=l.strip()) and not v.startswith('#')]
-for p in (Path('Morata-Regular.ttf'),Path('Morata-Regular.otf')):
+for p in (Path('fonts/ttf/Morata-Regular.ttf'),Path('fonts/otf/Morata-Regular.otf')):
     f=TTFont(p); c=f.getBestCmap(); order=f.getGlyphOrder()
     missing=[]
     for n in core:

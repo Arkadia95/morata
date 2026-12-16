@@ -2,9 +2,11 @@
 
 Morata Regular 1.300 is an original display typeface by Arteflex Studio. This package contains the editable UFO, built TTF and OTF, and a specimen.
 
+![Morata Regular specimen](documentation/Morata-Latin-Core-Specimen.png)
+
 ## Build
 
-Python 3.12 is recommended. Create a virtual environment, install `requirements.txt`, activate the environment, then run `./build.sh`. Edit `Morata-Regular.ufoz` for design changes. The checked-in `Morata-Regular.ttf` is the primary Google Fonts submission binary.
+Python 3.12 is recommended. Create a virtual environment, install `requirements.txt`, activate the environment, then run `sh sources/build.sh`. Edit `sources/Morata-Regular.ufoz` for design changes. The checked-in `fonts/ttf/Morata-Regular.ttf` is the primary Google Fonts submission binary.
 
 ## Submission status
 
